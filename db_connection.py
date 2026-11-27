@@ -303,7 +303,7 @@ def create_production_order(produto, quantidade_meta=10):
     try:
         nova_op = {
             "produto": produto,
-            "quantidade_meta": int(quantidade_meta),
+            "quantidade_pedida": int(quantidade_meta),
             "quantidade_produzida": 0,
             "status": "PENDING"
         }
